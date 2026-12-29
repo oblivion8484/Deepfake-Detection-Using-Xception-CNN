@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Project &amp; Team · Deepfake Detection using Xception CNN</title>
+<link rel="stylesheet" href="css/design.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span>Dept. of Computer Science &amp; Engineering</span>
+    <nav class="nav" aria-label="Main"><a href="homerun.html">Detector</a><a href="project.html" aria-current="page">Project &amp; Team</a></nav>
+    <span>Minor project · Group 93</span>
+  </div>
+
+  <header class="page-head">
+    <h1>Project &amp; <mark>Team</mark></h1>
+    <p>Web Based Multimedia Deepfake Detection using Xception CNN. </p>
+  </header>
+
+  <section class="section">
+    <h2>About the project</h2>
+    <p>This project focuses on detecting manipulated and AI-generated media using an Xception CNN-based approach. Users upload an image or a short video through a web page, and the system is intended to classify it as authentic or manipulated.</p>
+  </section>
+
+  <section class="section">
+    <h2>Problem statement</h2>
+    <p>Existing deepfake detection systems have demonstrated effective detection of several types of manipulated media, but their performance may decrease when tested on unseen manipulation techniques, datasets, or different media conditions. AI-generated and conventionally manipulated media can also produce different visual artifacts, making generalization challenging.</p> 
+
+<p>Additionally, many research-based detection models are not provided as simple, accessible applications for end users.</p> 
+
+<p>Therefore, this project focuses on developing and evaluating a neural-network-based system for detecting diverse manipulated media and deploying it through a web-based interface.
+</p>
+  </section>
+
+  <section class="section">
+    <h2>Objectives</h2>
+    <ul class="list">
+      <li>Develop a neural-network-based system to identify manipulated images and videos.</li>
+      <li>Detect different forms of AI-generated and conventionally manipulated media.</li>
+      <li>Evaluate the model using metrics such as accuracy, precision, recall, and F1-score.</li>
+      <li>Integrate the trained model into a simple web-based application for easy media analysis.</li>
+      <li>Study how well the model performs on different manipulation types and media conditions.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Proposed methodology</h2>
+    <p>The intended pipeline, from upload to result:</p>
+    <ol class="steps seven"><li>Upload</li><li>Frame extraction</li><li>Face detection</li><li>Preprocessing</li><li>Xception CNN</li><li>Classification</li><li>Result</li></ol>
+  </section>
+
+  <section class="section">
+    <h2>Technology stack</h2>
+    <div class="grid">
+      <div class="panel plain"><div class="tag">Frontend</div>
+        <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+      <div class="panel plain"><div class="tag">Backend</div>
+        <ul><li>Python</li><li>Flask</li></ul></div>
+      <div class="panel plain"><div class="tag">Machine learning</div>
+        <ul><li>Xception CNN</li><li>TensorFlow</li></ul></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Key features</h2>
+    <div class="grid">
+      <div class="panel"><h3>Image Analysis</h3><p>Support for JPG and PNG images as input for deepfake detection.</p></div>
+      <div class="panel"><h3>Video Analysis</h3><p>Analyse short MP4 videos by examining selected frames for potential signs of manipulation.</p></div>
+      <div class="panel"><h3>Face-Based Detection</h3><p>Identify and analyse facial regions to focus deepfake detection on the most relevant areas of the media.</p></div>
+      <div class="panel"><h3>Xception CNN Classification</h3><p>Use an Xception-based deep learning model to classify facial media as authentic or potentially manipulated.</p></div>
+      <div class="panel"><h3>Web-Based Interface</h3><p>Provide a simple interface for uploading media, reviewing the input, and viewing the detection results.</p></div>
+    </div>
+
+  </section>
+
+  <section class="section">
+    <h2>Team</h2>
+    <div class="grid">
+      <div class="panel"><div class="tag">Team Member 1</div>
+        <dl class="fields"><div><dt>Name</dt><dd class="ph">Mehar Malhotra</dd></div><div><dt>Roll no.</dt><dd class="ph">10323210065</dd></div><div><dt>Role</dt><dd class="ph">Backend and Integration</dd></div></dl></div>
+      <div class="panel"><div class="tag">Team Member 2</div>
+        <dl class="fields"><div><dt>Name</dt><dd class="ph">Lucky Sharma</dd></div><div><dt>Roll no.</dt><dd class="ph">10323210056</dd></div><div><dt>Role</dt><dd class="ph">Frontend</dd></div></dl></div>
+      <div class="panel"><div class="tag">Team Member 3</div>
+        <dl class="fields"><div><dt>Name</dt><dd class="ph">Naina</dd></div><div><dt>Roll no.</dt><dd class="ph">1032210039</dd></div><div><dt>Role</dt><dd class="ph">Backend and Integration</dd></div></dl></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Faculty &amp; department</h2>
+    <div class="grid">
+      <div class="panel"><div class="tag">Project Guide</div>
+        <p class="ph">Mr. Shresth</p><p class="ph">Project Supervisor</p></div>
+      <div class="panel"><div class="tag">Project Guide</div>
+        <p class="ph">Dr. Indu Sharma</p><p class="ph">Class Incharge</p></div>
+      <div class="panel"><div class="tag">Academic information</div>
+        <dl class="fields">
+          <div><dt>Department</dt><dd>Computer Science &amp; Engineering</dd></div>
+          <div><dt>University</dt><dd class="ph">SRM UNiversity Sonepat</dd></div>
+          <div><dt>Year</dt><dd>2026–27</dd></div>
+          <div><dt>Project</dt><dd>Minor project</dd></div>
+          <div><dt>Group</dt><dd>93</dd></div>
+        </dl></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Future scope</h2>
+    <ul class="list">
+      <li>Improved model generalization to unseen manipulation types</li>
+      <li>Larger and more varied datasets</li>
+      <li>Support for more manipulation types</li>
+      <li>Improved video-level analysis</li>
+      <li>Explainable AI and visualization of model decisions</li>
+      <li>Deployment at larger scale</li>
+    </ul>
+  </section>
+</div>
+<div class="wrap"><footer>Academic Year 2026–27</footer></div>
+</body>
+</html>

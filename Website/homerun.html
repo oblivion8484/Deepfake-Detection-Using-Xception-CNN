@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deepfake Detection using Xception CNN</title>
+<link rel="stylesheet" href="css/design.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span>Dept. of Computer Science &amp; Engineering</span>
+    <nav class="nav" aria-label="Main"><a href="homerun.html" aria-current="page">Detector</a><a href="project.html">Project &amp; Team</a></nav>
+    <span>Minor project · Group 93</span>
+  </div>
+  <div class="hero">
+    <div>
+      <h1>Deepfake Detection using <mark>Xception CNN</mark></h1>
+      <p class="sub">Upload an image or a short video and find out whether it looks authentic or manipulated.</p>
+      <div class="chips"><span>JPG / PNG</span><span>MP4 clips</span><span>Forensic analysis</span></div>
+    </div>
+    <div class="panel">
+      <div class="tag">Scanner</div>
+      <label class="drop" id="drop" for="file"><b>Drop a file here</b><small>or click to browse · up to 50 MB</small></label>
+      <input type="file" id="file" accept="image/jpeg,image/png,video/mp4">
+      <div class="stage" id="stage"></div>
+      <div class="btns"><button id="go" disabled>Analyse</button><button class="alt" id="clear" style="display:none">Reset</button></div>
+      <div id="note" role="status"></div>
+      <div class="res" id="res">
+        <p class="verdict" id="verdict"></p>
+        <div class="score" id="score"></div>
+        <div class="meter" id="meter"><i id="needle"></i></div>
+        <p class="meter-label"><span>Real</span><span>Fake probability (Xception model)</span><span>Fake</span></p>
+        <div class="modelmeta" id="modelmeta"></div>
+        <div class="maps" id="inputs"></div>
+        <h3 class="fx-title">Forensic analysis</h3>
+        <p class="fx-note">Supporting measurements computed from the file. They do not change the model's verdict.</p>
+        <div id="sigs"></div>
+        <div class="maps" id="maps"></div>
+        <div class="maps" id="frames"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="band"><div>Images &nbsp;/&nbsp; Videos &nbsp;/&nbsp; Face swaps &nbsp;/&nbsp; AI-generated faces &nbsp;/&nbsp; Edited media &nbsp;/&nbsp; Images &nbsp;/&nbsp; Videos &nbsp;/&nbsp; Face swaps &nbsp;/&nbsp; AI-generated faces &nbsp;/&nbsp; Edited media &nbsp;/&nbsp;</div></div>
+
+<div class="wrap"><div class="about">
+  <h2>About the project</h2>
+  <div><p>Deepfakes are digitally manipulated images and videos created through AI-based techniques such as face generation and face swapping, as well as conventional editing. As manipulation becomes more realistic, visual inspection alone is increasingly unreliable.</p><p>This project develops a web-based neural-network system that analyzes media and classifies it as authentic or potentially manipulated.</p></div>
+  <ol class="steps"><li>Upload</li><li>Frame extraction</li><li>Face detection</li><li>Xception CNN</li><li>Result</li></ol>
+</div></div>
+<div class="wrap"><footer>Academic Year 2026–27</footer></div>
+
+<script src="js/functionality.js"></script>
+</body>
+</html>
