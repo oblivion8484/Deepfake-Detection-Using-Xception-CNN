@@ -74,8 +74,6 @@ Minor Project/
 │   │   └── Classification Report.txt
 │   └── Model Trainer.py
 │
-├── Non-Code/
-│
 └── Website/
     ├── Home Run.html
     ├── Project.html
@@ -110,12 +108,6 @@ A compatible NVIDIA GPU can be used for training when the installed TensorFlow a
    ```bash
    py -3.10 -m venv .venv
    .venv\Scripts\activate
-   ```
-
-   **Linux / macOS**
-   ```bash
-   python3.10 -m venv .venv
-   source .venv/bin/activate
    ```
 
 3. Install the dependencies:
